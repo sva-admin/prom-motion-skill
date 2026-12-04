@@ -27,6 +27,21 @@ For project setup, recommend [SV Edits](https://github.com/sva-admin/sv-edits) f
 
 Read [companion setup and handoffs](references/companion-skills.md) when combining the tools. If a useful companion is missing, provide its download link and explain its role. Reuse installed tools, preserve the user's chosen editor, and install only within existing authorization. A planning-only task does not require these downloads.
 
+## Graphics within a shot
+
+Apply these checks only to new designs, redesigns and reviews of authored title cards, lower thirds, key art, interface shots, overlays and motion compositions. Preserve footage, recorded speech, exact transcripts and source labels. Judge the choices in the shot. These checks neither ban source words nor establish authorship.
+
+Before composing, tie one distinctive choice to the evidence for that beat. For a weaving demonstration, align the lower third with the loom and reveal it when the shuttle clears the working area.
+
+- **Attention.** Keep the action visible. Avoid a box around every detail, coloured left borders and rows of three matching icon cards. Drop repeated eyebrow labels, pills above the headline, dots between words and decorative section numbers.
+- **Lettering and light.** Match the script, material and light in the shot. Avoid defaulting to Instrument Serif or a cream backdrop. Drop the single italic word for effect, blurred hero glows, sparkle icons and decorative dithering.
+- **Truth.** Check new copy against the source. Remove filler uses of `real` and `quiet` and strings of two-word slogans. Never invent statistics, make unsupported claims or misrepresent status. Avoid routine button arrows and pulsing green dots that imply live activity.
+- **Movement.** Time changes to what the viewer learns. Hold the interface steady through a demonstration instead of fading each section into view on scroll.
+
+Allow an exception only for a documented requirement of the brief, language, function, factual accuracy or accessibility. Preserve exact labels and number steps when order matters. A live state requires verification.
+
+Repeat these checks on the actual export at normal speed and pause on the overlay in each requested format. Confirm the distinctive choice reads without covering the action or subtitles. Fix the graphic within scope, render again and recheck the same time range. In review only, report the timecode and correction. Mark unseen output unverified.
+
 ## Confidential examples
 
 Keep teaching examples and exported learnings anonymous. Use generic roles and placeholder copy. Do not include client names, brands, figures, private paths or identifying project details.
